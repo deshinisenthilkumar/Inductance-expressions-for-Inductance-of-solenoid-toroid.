@@ -1,0 +1,1 @@
+# Inductance-expressions-for-Inductance-of-solenoid-toroid.
